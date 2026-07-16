@@ -1,0 +1,5 @@
+package com.maniyath.neethu.spendly
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
