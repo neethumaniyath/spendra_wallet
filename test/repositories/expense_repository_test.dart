@@ -1,7 +1,7 @@
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:spendly/data/database/app_database.dart';
-import 'package:spendly/data/repositories/expense_repository.dart';
+import 'package:spendra_wallet/data/database/app_database.dart';
+import 'package:spendra_wallet/data/repositories/expense_repository.dart';
 
 void main() {
   late AppDatabase db;

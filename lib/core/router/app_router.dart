@@ -1,5 +1,5 @@
 import 'package:go_router/go_router.dart';
-import 'package:spendly/presentation/settings/screens/setting_screen.dart';
+import 'package:spendra_wallet/presentation/settings/screens/setting_screen.dart';
 import '../../presentation/dashboard/screens/dashboard_screen.dart';
 import '../../presentation/expenses/screens/add_expense_screen.dart';
 import '../../presentation/charts/screens/charts_screen.dart';

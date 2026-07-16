@@ -1,9 +1,9 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:spendly/data/database/app_database.dart';
-import 'package:spendly/data/repositories/expense_repository.dart';
-import 'package:spendly/presentation/expenses/bloc/expense_list_bloc.dart';
+import 'package:spendra_wallet/data/database/app_database.dart';
+import 'package:spendra_wallet/data/repositories/expense_repository.dart';
+import 'package:spendra_wallet/presentation/expenses/bloc/expense_list_bloc.dart';
 
 void main() {
   late AppDatabase db;

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:spendly/presentation/settings/widget/add_category_dialog.dart';
+import 'package:spendra_wallet/presentation/settings/widget/add_category_dialog.dart';
 
 import '../../../core/constants/category_icons.dart';
 import '../../../data/database/app_database.dart';

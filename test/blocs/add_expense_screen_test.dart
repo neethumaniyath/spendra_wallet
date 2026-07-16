@@ -3,12 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
-import 'package:spendly/data/database/app_database.dart';
-import 'package:spendly/data/repositories/category_repository.dart';
-import 'package:spendly/data/repositories/expense_repository.dart';
-import 'package:spendly/data/repositories/settings_repository.dart';
-import 'package:spendly/presentation/expenses/screens/add_expense_screen.dart';
-import 'package:spendly/presentation/settings/cubit/settings_cubit.dart';
+import 'package:spendra_wallet/data/database/app_database.dart';
+import 'package:spendra_wallet/data/repositories/category_repository.dart';
+import 'package:spendra_wallet/data/repositories/expense_repository.dart';
+import 'package:spendra_wallet/data/repositories/settings_repository.dart';
+import 'package:spendra_wallet/presentation/expenses/screens/add_expense_screen.dart';
+import 'package:spendra_wallet/presentation/settings/cubit/settings_cubit.dart';
 
 void main() {
   late AppDatabase db;
