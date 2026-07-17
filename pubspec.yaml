@@ -57,6 +57,8 @@ dev_dependencies:
   build_runner: ^2.4.0
   bloc_test: ^9.1.0
   mocktail: ^1.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -74,6 +76,24 @@ flutter:
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/icon_1024.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icons/icon_1024.png"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#F8FAFB"
+  image: assets/icons/icon_1024.png
+  color_dark: "#151C26"
+  image_dark: assets/icons/icon_1024.png
+  android_12:
+    color: "#F8FAFB"
+    image: assets/icons/icon_1024.png
+    color_dark: "#151C26"
+    image_dark: assets/icons/icon_1024.png
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

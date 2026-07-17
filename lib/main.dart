@@ -37,6 +37,7 @@ class SpendlyApp extends StatelessWidget {
           buildWhen: (prev, curr) => prev.themeMode != curr.themeMode,
           builder: (context, settings) {
             return MaterialApp.router(
+              debugShowCheckedModeBanner: false,
               title: 'Spendly',
               theme: ThemeData(
                 colorScheme:
